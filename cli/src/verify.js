@@ -13,7 +13,7 @@ if (status !== 200) { console.error(`tx lookup failed: HTTP ${status}`); process
 const expected = file ? sha256HexOf(readFileSync(file)) : undefined;
 const report = inspectSealTx(json, expected);
 if (report.signer) {
-  try { const s = await fetchPqcStatus({ rest: REST, address: report.signer }); report.checks.signerPqcKeyRegistered = s?.found === true; }
+  try { const s = await fetchPqcStatus({ rest: REST, address: report.signer }); report.checks.signerPqcKeyRegistered = s?.registered === true; }
   catch { report.checks.signerPqcKeyRegistered = null; }
 }
 report.ok = report.ok && report.checks.signerPqcKeyRegistered !== false;

@@ -42,8 +42,8 @@ Explorer: https://explore.qore.network (switch the header toggle to **Testnet**)
 | What | Value |
 | --- | --- |
 | Seal account (CLI, hybrid signer) | `qor1tqya5twywj8l9zzf8v3atafe0y2fldhv4kesuf` |
-| ML-DSA-87 key registration tx | _TX_REGISTER_ |
-| First hybrid-signed seal tx (this README's `demo/hello-qday.txt`) | _TX_SEAL_ |
+| ML-DSA-87 key registration tx | [`F3E610DA4AF167BE7439F0BB91DB6C5502EAF93687B965276C58A4F786F4CCD1`](https://explore.qore.network/tx/F3E610DA4AF167BE7439F0BB91DB6C5502EAF93687B965276C58A4F786F4CCD1) · [REST](https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/F3E610DA4AF167BE7439F0BB91DB6C5502EAF93687B965276C58A4F786F4CCD1) |
+| First hybrid-signed seal tx (this README's `demo/hello-qday.txt`) | [`A9668E6B85767816A2CAE74EC0F055037B32B97E68D4E33B923A8417BDDD674B`](https://explore.qore.network/tx/A9668E6B85767816A2CAE74EC0F055037B32B97E68D4E33B923A8417BDDD674B) · [REST](https://api-testnet.qore.host/cosmos/tx/v1beta1/txs/A9668E6B85767816A2CAE74EC0F055037B32B97E68D4E33B923A8417BDDD674B) · [verify in the app](https://lisaaai200.github.io/qday-seal/?tx=A9668E6B85767816A2CAE74EC0F055037B32B97E68D4E33B923A8417BDDD674B) |
 
 Verify any of them yourself:
 

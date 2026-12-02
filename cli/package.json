@@ -1,0 +1,19 @@
+{
+  "name": "qday-seal-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Q-Day Seal CLI: seal a file's SHA-256 on QoreChain testnet with a hybrid (secp256k1 + ML-DSA-87) signed transaction, and verify seals.",
+  "license": "MIT",
+  "scripts": {
+    "keygen": "node src/keygen.js",
+    "status": "node src/status.js",
+    "register": "node src/register.js",
+    "seal": "node src/seal.js",
+    "verify": "node src/verify.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@qorechain/sdk": "^0.14.0"
+  }
+}

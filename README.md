@@ -82,6 +82,8 @@ npm test
 - QoreX dApp integration guide — https://docs.qorechain.io/qorex/dapp-integration
 - React, Vite, TypeScript. `cosmjs-types` (dev check only).
 
+AI usage is documented in [AI_USAGE.md](AI_USAGE.md).
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE). Testnet only: nothing here touches mainnet or real funds.

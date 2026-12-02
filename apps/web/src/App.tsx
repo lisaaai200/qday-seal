@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 
 import { createClient, type QoreChainClient } from "@qorechain/sdk";
 
@@ -88,6 +88,9 @@ export function App(): JSX.Element {
     }
     setReport(rep);
   });
+
+  // Deep link: ?tx=<hash> verifies that seal on load, so a seal can be shared as a URL.
+  useEffect(() => { if (verifyHash) void verify(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (
     <main style={{ fontFamily: "system-ui, sans-serif", maxWidth: 760, margin: "0 auto", padding: "1.5rem 1rem 3rem", lineHeight: 1.5, color: "#e6edf7" }}>
